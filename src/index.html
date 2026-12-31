@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Capella, Sound Installation Playground v.2</title>
+<meta name="claude:search" content="A first-person 3D sound installation playground set in an acoustic digital twin of a vaulted stone chapel. Place loudspeakers, spotlights, video projectors, images and fog, load local files, then press SHOW to walk through the piece with measured reverberation in real time. Unofficial, non-commercial. Also: auralisation, convolution reverb, spatial audio sandbox, virtual gallery.">
+<link rel="icon" href="/*ICO*/">
+<style>/*CSS*/</style>
+</head>
+<body data-mode="intro">
+<canvas id="view" aria-label="3D view of the chapel"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<main id="intro">
+  <div class="logo" role="img" aria-label="Acoustic Heritage Collective"></div>
+  <h1>La Capella,<br>Sound Installation Playground v.2</h1>
+  <p class="lead">Create your original sound installations using an acoustic digital twin of Centre d’Art La Capella.</p>
+  <button id="enter" type="button">Enter Installation Mode</button>
+  <p class="hint">Best with headphones, a keyboard and a mouse. Your files stay on this computer.</p>
+  <p id="load" role="status"></p>
+  <footer>
+    <p>This is an unofficial website. Non Commercial. For personal and educational Use only.</p>
+    <p>Impulse Responses by Ɇ₥łⱠłØ ₥₳ⱤӾ and Mathias Klenner<br>3d Model by Ɇ₥łⱠłØ ₥₳ⱤӾ, Mathias Klenner and Joan Lavandeira.<br>Footsteps by securesubset (Freesound 813622).<br>Idea and production by The Acoustic Heritage Collective.</p>
+  </footer>
+</main>
+
+<aside id="panel" aria-label="Installation menu"></aside>
+<button id="fold" type="button">Close menu</button>
+<section id="map" aria-label="Plan of the chapel"><canvas id="plan"></canvas><div class="keys"><p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> walk</p><p><kbd>Shift</kbd> walk faster</p><p>Drag the view to look around</p><p>Drag an element to move it, with <kbd>Shift</kbd> for height</p><p>Click the plan to go there</p><div class="meter" aria-hidden="true"><i id="meter"></i></div></div></section>
+
+<div id="showbar"><div class="sb"><button id="stop" type="button">STOP <kbd>P</kbd></button><button id="cast" type="button">CAST</button></div><div id="castbox" hidden><input id="castlink" readonly aria-label="Link for viewers"><button id="castcopy" type="button">Copy link</button><p id="castn" role="status"></p><p>Viewers see and hear what you do. Keep this tab open and visible.</p></div><span>Click the room to look with the mouse. <kbd>Esc</kbd> frees the cursor.</span></div>
+<div id="toast" role="status"></div>
+<main id="watch">
+  <video id="wv" playsinline></video>
+  <div class="wcard"><div class="logo" role="img" aria-label="Acoustic Heritage Collective"></div><h1>La Capella, Sound Installation Playground v.2</h1><p class="lead">A live sound installation in an acoustic digital twin of Centre d’Art La Capella. Use headphones: the sound is binaural.</p><button id="wgo" type="button">Watch</button><p id="wstat" role="status"></p></div>
+  <button id="wfull" type="button">Full screen</button>
+</main>
+
+<dialog id="about" aria-labelledby="abt">
+  <h2 id="abt">La Capella, Sound Installation Playground v.2</h2>
+  <p>Create your original sound installations using an acoustic digital twin of Centre d’Art La Capella.</p>
+  <p>This is an unofficial website. Non Commercial. For personal and educational Use only.</p>
+  <p>Impulse Responses by Ɇ₥łⱠłØ ₥₳ⱤӾ and Mathias Klenner<br>3d Model by Ɇ₥łⱠłØ ₥₳ⱤӾ, Mathias Klenner and Joan Lavandeira.<br>Footsteps by securesubset (Freesound 813622).<br>Idea and production by The Acoustic Heritage Collective.</p>
+  <p class="meta">Every loudspeaker and footstep is convolved in your browser with a four-channel (ambisonic) impulse response measured in the chapel. Nothing is uploaded.</p>
+  <button id="aboutx" type="button">Close</button>
+</dialog>
+<script>window.__ASSETS__=/*ASSETS*/;</script>
+<script type="module">/*JS*/</script>
+</body>
+</html>
